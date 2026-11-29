@@ -1,0 +1,56 @@
+/* Минимальный сброс: остальное даёт MUI CssBaseline и theme */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Видимый фокус для клавиатуры: MUI по умолчанию даёт только бледный ripple */
+.Mui-focusVisible,
+a:focus-visible {
+  outline: 3px solid #0f766e !important;
+  outline-offset: 2px;
+}
+
+/* Skip-ссылка спрятана за краем экрана и выезжает при фокусе */
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  z-index: 2000;
+  padding: 8px 16px;
+  background: #0f766e;
+  color: #fff;
+  border-radius: 8px;
+  font: 600 16px Inter, Arial, sans-serif;
+}
+.skip-link:focus {
+  top: 8px;
+}
+
+/* ЛР12: подсказка графика — над точкой, не перехватывает мышь */
+.chart-tooltip {
+  position: absolute;
+  transform: translate(-50%, calc(-100% - 16px));
+  pointer-events: none;
+  background: #1c1917;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font: 14px/1.4 Inter, Arial, sans-serif;
+  white-space: nowrap;
+  z-index: 10;
+}
+.chart-point {
+  cursor: pointer;
+}
+/* outline у SVG-круга рисуется квадратом — фокус показываем тёмным кольцом */
+.chart-point:focus-visible {
+  outline: none;
+  stroke: #1c1917;
+  stroke-width: 3px;
+}

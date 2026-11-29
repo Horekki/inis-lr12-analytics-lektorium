@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="70" viewBox="0 0 260 70" fill="none">
+  <!-- как в ЛР1 (Figma): бирюзовый квадрат с буквой «Л» + название -->
+  <rect x="4" y="11" width="48" height="48" rx="8" fill="#0F766E"/>
+  <text x="28" y="46" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, Helvetica, sans-serif" font-size="30" font-weight="600">Л</text>
+  <text x="64" y="46" fill="#1C1917" font-family="Inter, Arial, Helvetica, sans-serif" font-size="26" font-weight="600">Лекториум</text>
+</svg>
